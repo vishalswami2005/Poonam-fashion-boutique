@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Poonam Fashion Boutique — Festive &amp; Contemporary Women's Ethnic Wear</title>
+  <meta name="description" content="Discover Poonam Fashion Boutique — curated festive salwar sets, handloom cotton churidars, modern co-ord sets, kurtis, crushed georgette dupattas, and modest abayas." />
+  <meta property="og:title" content="Poonam Fashion Boutique" />
+  <meta property="og:description" content="Festive salwar sets, handloom cotton churidars, contemporary co-ords &amp; timeless ethnic elegance." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/images/hero-editorial.jpg" />
+  <meta name="theme-color" content="#161210" />
+
+  <!-- Editorial Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+</head>
+<body>
+  <!-- Editorial Curtain Preloader -->
+  <div class="preloader" id="preloader" role="presentation">
+    <div class="preloader__brand"><span>Poonam</span></div>
+    <div class="preloader__tagline">Fashion Boutique</div>
+    <div class="preloader__progress"><div class="preloader__bar" id="preloaderBar"></div></div>
+    <div class="preloader__count" id="preloaderCount">00%</div>
+  </div>
+
+  <!-- Top Scroll Progress Hairline -->
+  <div class="scroll-progress" aria-hidden="true">
+    <span class="scroll-progress__bar" id="scrollProgressBar"></span>
+  </div>
+
+  <!-- Announcement Bar -->
+  <div class="announcement-bar" id="announcementBar">
+    Free Shipping Above <span>₹1,999</span><span class="announce-extra"> &nbsp;·&nbsp; New Festive Collection 2026 Live</span>
+  </div>
+
+  <!-- Adaptive Glassmorphic Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container site-header__inner">
+      <div style="display:flex;align-items:center;gap:0.75rem;">
+        <button type="button" class="icon-btn mobile-menu-btn" id="openMobileMenuBtn" aria-label="Open menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h12"/></svg>
+        </button>
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="#categories" class="nav-link">Categories</a>
+          <a href="#collections" class="nav-link">Shop</a>
+          <a href="#lookbook" class="nav-link">Lookbook</a>
+          <a href="#story" class="nav-link">Our Story</a>
+        </nav>
+      </div>
+
+      <a href="#top" class="brand-logo" aria-label="Poonam Fashion Boutique Home">
+        <span class="brand-logo__name">Poonam</span>
+        <span class="brand-logo__sub">Fashion Boutique</span>
+      </a>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="openSearchBtn" aria-label="Search products">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+        <button type="button" class="icon-btn" id="openWishlistBtn" aria-label="Open wishlist">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          <span class="badge-count is-empty" id="wishlistCount">0</span>
+        </button>
+        <button type="button" class="icon-btn" id="openCartBtn" aria-label="Open shopping bag">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="badge-count is-empty" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section with Masked Split-Line Reveal & Scroll Parallax -->
+    <section class="hero" aria-label="Featured festive collection">
+      <div class="hero__media" aria-hidden="true">
+        <img class="hero__img" src="assets/images/hero-editorial.jpg" alt="Woman wearing ivory and antique gold embroidered festive Chanderi silk salwar suit" />
+      </div>
+      <div class="hero__scrim" aria-hidden="true"></div>
+      <div class="hero__grain" aria-hidden="true"></div>
+
+      <div class="container hero__content">
+        <div class="hero__text">
+          <span class="eyebrow eyebrow--light hero-fade hero-fade--d1">Festive &amp; Everyday Edit · 2026</span>
+          <h1 class="hero__title">
+            <span class="mask-line mask-line--d1"><span class="mask-line__inner">Timeless Grace,</span></span>
+            <span class="mask-line mask-line--d2"><span class="mask-line__inner">Crafted for <em>Modern</em></span></span>
+            <span class="mask-line mask-line--d3"><span class="mask-line__inner">Celebrations.</span></span>
+          </h1>
+          <p class="hero__desc hero-fade hero-fade--d2">
+            Discover thoughtfully curated Chanderi festive salwar sets, breathable handloom cotton churidars, effortless linen co-ords, and sheer dupattas — designed to move with you.
+          </p>
+          <div class="hero__actions hero-fade hero-fade--d3">
+            <a href="#collections" class="btn btn--light" data-magnetic>
+              Shop New Arrivals
+              <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+            <a href="#lookbook" class="btn btn--outline-light" data-magnetic>Explore Lookbook</a>
+          </div>
+        </div>
+
+        <aside class="hero__aside hero-fade hero-fade--d3">
+          <div class="hero__stat-card">
+            <div class="hero__stat-value">₹999+</div>
+            <div class="hero__stat-label">Curated Boutique Starting Price</div>
+          </div>
+          <a href="#categories" class="hero__scroll-cue">
+            <span class="hero__scroll-line"></span>
+            Scroll to discover
+          </a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Infinite Kinetic Marquee Ticker -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <div class="marquee__group">
+          <span class="marquee__item">Festive Salwar Sets</span><span class="marquee__dot"></span>
+          <span class="marquee__item">Handloom Cotton Churidars</span><span class="marquee__dot"></span>
+          <span class="marquee__item">Contemporary Co-ords</span><span class="marquee__dot"></span>
+          <span class="marquee__item">Embroidered Kurtis</span><span class="marquee__dot"></span>
+          <span class="marquee__item">Crushed Georgette Dupattas</span><span class="marquee__dot"></span>
+          <span class="marquee__item">Modest Layered Abayas</span><span class="marquee__dot"></span>
+        </div>
+        <div class="marquee__group">
+          <span class="marquee__item">Festive Salwar Sets</span><span class="marquee__dot"></span>
+          <span class="marquee__item">Handloom Cotton Churidars</span><span class="marquee__dot"></span>
+          <span class="marquee__item">Contemporary Co-ords</span><span class="marquee__dot"></span>
+          <span class="marquee__item">Embroidered Kurtis</span><span class="marquee__dot"></span>
+          <span class="marquee__item">Crushed Georgette Dupattas</span><span class="marquee__dot"></span>
+          <span class="marquee__item">Modest Layered Abayas</span><span class="marquee__dot"></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Shop by Category Grid (Curtain Reveal + 3D Specular Tilt) -->
+    <section class="section-pad" id="categories">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header__left" data-reveal>
+            <span class="eyebrow">Curated Edits</span>
+            <h2 class="section-heading">Shop by <em>Category</em></h2>
+          </div>
+          <p class="section-subtitle" data-reveal data-stagger="2">
+            From luminous Chanderi celebration pieces to breathable everyday weaves, every edit brings comfort and quiet elegance together.
+          </p>
+        </div>
+
+        <div class="categories-grid" id="categoriesGrid"></div>
+      </div>
+    </section>
+
+    <!-- Featured Collections / Interactive Storefront -->
+    <section class="section-pad catalog-section" id="collections">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header__left" data-reveal>
+            <span class="eyebrow">Signature Collection</span>
+            <h2 class="section-heading">Featured <em>Arrivals</em></h2>
+          </div>
+          <p class="section-subtitle" data-reveal data-stagger="2">
+            Tap any color swatch to preview shades, save favorites to your wishlist, or checkout swiftly via WhatsApp.
+          </p>
+        </div>
+
+        <div class="catalog-toolbar" data-reveal>
+          <div class="filter-tabs" id="filterTabs" role="tablist" aria-label="Filter collections">
+            <span class="filter-pill-indicator" id="filterIndicator" aria-hidden="true"></span>
+            <button type="button" class="filter-tab is-active" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter-tab" data-filter="salwar" aria-pressed="false">Salwar Sets</button>
+            <button type="button" class="filter-tab" data-filter="churidar" aria-pressed="false">Churidars</button>
+            <button type="button" class="filter-tab" data-filter="coords" aria-pressed="false">Co-ords</button>
+            <button type="button" class="filter-tab" data-filter="kurtis" aria-pressed="false">Kurtis</button>
+            <button type="button" class="filter-tab" data-filter="dupattas" aria-pressed="false">Dupattas</button>
+            <button type="button" class="filter-tab" data-filter="abayas" aria-pressed="false">Abayas</button>
+          </div>
+
+          <label class="catalog-sort">
+            <span>Sort</span>
+            <select id="sortSelect" aria-label="Sort products">
+              <option value="featured">Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="name">Alphabetical</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="products-grid" id="productsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Draggable Horizontal Lookbook Runway -->
+    <section class="section-pad lookbook-section" id="lookbook">
+      <div class="lookbook-watermark" aria-hidden="true">Poonam Editorial · 2026</div>
+      <div class="container lookbook-section__header">
+        <div class="section-header__left" data-reveal>
+          <span class="eyebrow eyebrow--light">Editorial Campaign</span>
+          <h2 class="section-heading section-heading--light">The Festive <em>Lookbook</em></h2>
+        </div>
+        <div class="lookbook-controls" data-reveal data-stagger="2">
+          <button type="button" class="circle-nav-btn" id="lookbookPrev" aria-label="Scroll lookbook left">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 19l-7-7 7-7"/></svg>
+          </button>
+          <button type="button" class="circle-nav-btn" id="lookbookNext" aria-label="Scroll lookbook right">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="lookbook-track-wrapper" id="lookbookWrapper">
+        <div class="lookbook-track" id="lookbookTrack"></div>
+      </div>
+    </section>
+
+    <!-- Brand Story Split Section -->
+    <section class="section-pad" id="story">
+      <div class="container story-grid">
+        <div class="story-media" data-reveal="curtain">
+          <div class="story-media__frame">
+            <img class="story-media__img" src="assets/images/brand-story.jpg" alt="Inside Poonam Fashion Boutique minimalist showroom" loading="lazy" />
+          </div>
+          <div class="story-media__float" data-reveal="scale" data-stagger="3">
+            <strong><span data-counter="15000" data-suffix="+">15,000+</span></strong>
+            <span>Happy Women Styled Across India</span>
+          </div>
+        </div>
+
+        <div class="story-content" data-reveal="right">
+          <span class="eyebrow">Our Story</span>
+          <h2 class="section-heading">Thoughtful Fabrics, <em>Effortless</em> Silhouette.</h2>
+          <p>
+            Poonam Fashion Boutique began with a simple promise: every woman deserves ethnic and contemporary wear that feels as graceful at a family celebration as it does on a sunlit weekday morning.
+          </p>
+          <p>
+            We handpick small-batch Chanderi silks, airy mulmul cottons, washed linens, and flowing Korean nida drapes — checking every seam, embroidery motif, and color tone before it reaches your wardrobe.
+          </p>
+
+          <div class="story-pillars">
+            <div>
+              <h3 class="story-pillar__title">Handpicked Quality</h3>
+              <p class="story-pillar__desc">Natural breathable textiles selected for comfort in warm coastal climates.</p>
+            </div>
+            <div>
+              <h3 class="story-pillar__title">Personal Styling</h3>
+              <p class="story-pillar__desc">Direct WhatsApp assistance for sizing, pairing dupattas, and gifting.</p>
+            </div>
+          </div>
+
+          <div>
+            <a href="#collections" class="btn btn--primary" data-magnetic>
+              Explore the Edit
+              <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Service Promises Strip -->
+    <section class="promises-section" aria-label="Boutique promises">
+      <div class="container promises-grid">
+        <div class="promise-item" data-reveal data-stagger="1">
+          <span class="promise-item__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+          </span>
+          <h3 class="promise-item__title">Fast Pan-India Dispatch</h3>
+          <p class="promise-item__desc">Dispatched within 24–48 hours in thoughtful boutique packaging.</p>
+        </div>
+        <div class="promise-item" data-reveal data-stagger="2">
+          <span class="promise-item__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </span>
+          <h3 class="promise-item__title">Quality Assured</h3>
+          <p class="promise-item__desc">Every garment is steam-checked and inspected before dispatch.</p>
+        </div>
+        <div class="promise-item" data-reveal data-stagger="3">
+          <span class="promise-item__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          </span>
+          <h3 class="promise-item__title">WhatsApp Concierge</h3>
+          <p class="promise-item__desc">Need help picking a size or fabric match? Chat directly with us.</p>
+        </div>
+        <div class="promise-item" data-reveal data-stagger="4">
+          <span class="promise-item__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </span>
+          <h3 class="promise-item__title">Small-Batch Drops</h3>
+          <p class="promise-item__desc">Fresh limited-run festive styles released every fortnight.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Testimonials -->
+    <section class="section-pad">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header__left" data-reveal>
+            <span class="eyebrow">Customer Love</span>
+            <h2 class="section-heading">Worn &amp; <em>Cherished</em></h2>
+          </div>
+          <p class="section-subtitle" data-reveal data-stagger="2">
+            Real notes from women who chose Poonam Fashion Boutique for weddings, festivals, and effortless everyday dressing.
+          </p>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card" data-reveal data-stagger="1">
+            <div>
+              <div class="testimonial-card__stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p class="testimonial-card__quote" style="margin-top:0.9rem;">
+                “The rosewood Chanderi salwar arrived looking even richer than the photos. The zari work is delicate and the fabric felt so light all evening.”
+              </p>
+            </div>
+            <div>
+              <div class="testimonial-card__author">Anjali Nair</div>
+              <div class="testimonial-card__loc">Kollam, Kerala</div>
+            </div>
+          </article>
+
+          <article class="testimonial-card" data-reveal data-stagger="2">
+            <div>
+              <div class="testimonial-card__stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p class="testimonial-card__quote" style="margin-top:0.9rem;">
+                “Ordered the sage cotton churidar and terracotta co-ord set via WhatsApp. Quick response, lovely packing, and the stitching fits beautifully.”
+              </p>
+            </div>
+            <div>
+              <div class="testimonial-card__author">Meera Menon</div>
+              <div class="testimonial-card__loc">Kochi, Kerala</div>
+            </div>
+          </article>
+
+          <article class="testimonial-card" data-reveal data-stagger="3">
+            <div>
+              <div class="testimonial-card__stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p class="testimonial-card__quote" style="margin-top:0.9rem;">
+                “Finally a boutique that keeps modest abayas and festive dupattas tasteful, minimal, and genuinely high quality without overcharging.”
+              </p>
+            </div>
+            <div>
+              <div class="testimonial-card__author">Fathima Rashid</div>
+              <div class="testimonial-card__loc">Thiruvananthapuram, Kerala</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter Invitation Banner -->
+    <section class="container" style="padding-bottom:clamp(4rem,7vw,6.5rem);">
+      <div class="newsletter-banner" data-reveal="scale">
+        <div>
+          <span class="eyebrow eyebrow--light">Private Access</span>
+          <h2 class="section-heading section-heading--light" style="margin-top:0.8rem;">
+            First Look at <em>New</em> Festive Drops
+          </h2>
+          <p style="color:var(--ink-inverse-muted);margin-top:0.9rem;max-width:44ch;">
+            Join our boutique list for early access to limited Chanderi edits, styling notes, and seasonal offers.
+          </p>
+        </div>
+        <form class="newsletter-form" id="newsletterForm">
+          <label for="newsletterEmail" class="sr-only">Email address</label>
+          <input type="email" id="newsletterEmail" class="newsletter-input" placeholder="Enter your email address" required />
+          <button type="submit" class="btn btn--light" data-magnetic>Join List</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand-logo" style="align-items:flex-start;text-align:left;">
+            <span class="brand-logo__name">Poonam</span>
+            <span class="brand-logo__sub">Fashion Boutique</span>
+          </div>
+          <p>
+            A modern women's boutique celebrating Indian craft, breathable natural fabrics, and timeless silhouettes made for everyday grace and festive moments.
+          </p>
+          <div class="footer-socials">
+            <a id="storeInstagram" href="https://instagram.com/" target="_blank" rel="noopener" class="footer-social-link" aria-label="Instagram">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a id="storeYoutube" href="https://youtube.com/" target="_blank" rel="noopener" class="footer-social-link" aria-label="YouTube">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Collections</h3>
+          <ul class="footer-links">
+            <li><a href="#collections">Festive Salwar Sets</a></li>
+            <li><a href="#collections">Cotton Churidars</a></li>
+            <li><a href="#collections">Co-ord Sets</a></li>
+            <li><a href="#collections">Kurtis</a></li>
+            <li><a href="#collections">Dupattas &amp; Abayas</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Boutique</h3>
+          <ul class="footer-links">
+            <li><a href="#lookbook">Festive Lookbook</a></li>
+            <li><a href="#story">Our Story</a></li>
+            <li><a href="#categories">All Categories</a></li>
+            <li><a href="#contact">Shipping &amp; Care</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Visit &amp; Contact</h3>
+          <div class="footer-contact">
+            <p id="storeAddress">Main Road, Fashion Enclave, Kerala, India</p>
+            <p>Phone / WhatsApp: <strong id="storePhone" style="color:var(--ink-inverse);font-weight:500;">+91 98765 43210</strong></p>
+            <p><a id="storeEmail" href="mailto:hello@poonamfashionboutique.com">hello@poonamfashionboutique.com</a></p>
+            <p style="font-size:0.8rem;opacity:0.7;margin-top:0.3rem;">Mon – Sat · 10:00 AM – 8:00 PM IST</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="currentYear">2026</span> Poonam Fashion Boutique. All rights reserved.</span>
+        <span>Crafted with editorial motion · Ready for GitHub Pages</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Shared Backdrop -->
+  <div class="backdrop" id="backdrop"></div>
+
+  <!-- Mobile Navigation Drawer -->
+  <aside class="drawer mobile-nav" id="mobileNav" aria-label="Mobile navigation">
+    <div class="drawer__header">
+      <span class="drawer__title">Menu</span>
+      <button type="button" class="icon-btn" style="color:var(--ink-primary);" data-close-overlay aria-label="Close menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div class="drawer__body">
+      <nav class="mobile-nav__links">
+        <a href="#categories">Categories</a>
+        <a href="#collections">Shop Collection</a>
+        <a href="#lookbook">Lookbook</a>
+        <a href="#story">Our Story</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </aside>
+
+  <!-- Search Overlay -->
+  <div class="search-overlay" id="searchOverlay" role="dialog" aria-label="Search boutique">
+    <div class="container">
+      <div class="search-bar">
+        <input type="search" id="searchInput" placeholder="Search salwar sets, cotton churidars, linen co-ords..." autocomplete="off" />
+        <button type="button" class="icon-btn" style="color:var(--ink-primary);" data-close-overlay aria-label="Close search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="search-results" id="searchResults"></div>
+    </div>
+  </div>
+
+  <!-- Shopping Bag Drawer -->
+  <aside class="drawer" id="cartDrawer" role="dialog" aria-label="Shopping bag">
+    <div class="drawer__header">
+      <h2 class="drawer__title">Your Bag</h2>
+      <button type="button" class="icon-btn" style="color:var(--ink-primary);" data-close-overlay aria-label="Close shopping bag">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div class="shipping-meter">
+      <span id="shippingText">Complimentary shipping on orders above ₹1,999</span>
+      <div class="shipping-meter__bar"><span class="shipping-meter__fill" id="shippingFill"></span></div>
+    </div>
+    <div class="drawer__body" id="cartBody"></div>
+    <div class="drawer__footer">
+      <div class="subtotal-row">
+        <span>Estimated Subtotal</span>
+        <span id="cartSubtotal">₹0</span>
+      </div>
+      <button type="button" class="btn btn--whatsapp btn--full" id="whatsappCheckoutBtn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+        Order via WhatsApp
+      </button>
+      <button type="button" class="btn btn--outline btn--full" data-close-overlay>Continue Shopping</button>
+    </div>
+  </aside>
+
+  <!-- Wishlist Drawer -->
+  <aside class="drawer" id="wishlistDrawer" role="dialog" aria-label="Saved wishlist">
+    <div class="drawer__header">
+      <h2 class="drawer__title">Saved Wishlist</h2>
+      <button type="button" class="icon-btn" style="color:var(--ink-primary);" data-close-overlay aria-label="Close wishlist">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div class="drawer__body" id="wishlistBody"></div>
+  </aside>
+
+  <!-- Quick View Product Modal -->
+  <div class="modal" id="quickViewModal" role="dialog" aria-modal="true" aria-labelledby="qvTitle">
+    <div class="modal__dialog">
+      <button type="button" class="modal__close" data-close-overlay aria-label="Close product preview">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+      <div class="modal__media">
+        <img id="qvImg" src="assets/images/cat-salwar.jpg" alt="" />
+      </div>
+      <div class="modal__content">
+        <span class="eyebrow" id="qvCategory">Category</span>
+        <h2 class="modal__title" id="qvTitle">Product Name</h2>
+        <div class="product-price">
+          <span class="product-price__current" id="qvPrice" style="font-size:1.25rem;">₹0</span>
+          <span class="product-price__compare" id="qvCompare"></span>
+        </div>
+        <p class="modal__desc" id="qvDesc"></p>
+
+        <div>
+          <span style="display:block;font-size:0.72rem;letter-spacing:0.14em;text-transform:uppercase;margin-bottom:0.45rem;color:var(--ink-secondary);">
+            Shade: <strong id="qvColorLabel" style="color:var(--ink-primary);">—</strong>
+          </span>
+          <div class="swatches" id="qvSwatches"></div>
+        </div>
+
+        <div>
+          <span style="display:block;font-size:0.72rem;letter-spacing:0.14em;text-transform:uppercase;margin-bottom:0.45rem;color:var(--ink-secondary);">Select Size</span>
+          <div class="size-grid" id="qvSizes"></div>
+        </div>
+
+        <button type="button" class="btn btn--primary btn--full" id="qvAddToBag" style="margin-top:0.4rem;">Add to Bag</button>
+
+        <div class="modal__details">
+          <span><strong>Fabric:</strong> <span id="qvFabric"></span></span>
+          <span><strong>Fit:</strong> <span id="qvFit"></span></span>
+          <span><strong>Care:</strong> <span id="qvCare"></span></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notifications Container -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <!-- Scripts -->
+  <script src="js/products.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
